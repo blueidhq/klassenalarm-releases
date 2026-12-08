@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-09-30T17:36:10Z",
+  "updatedAt": "2026-12-08T12:47:59Z",
   "windows": {
-    "version": "1.0.15.0",
-    "publishedAt": "2026-09-21T16:55:20Z",
-    "fileName": "Klassenalarm-Setup-1.0.15.0.exe",
-    "downloadUrl": "https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/1.0.15.0/Klassenalarm-Setup-1.0.15.0.exe",
-    "releaseUrl": "https://github.com/blueidhq/klassenalarm-releases/releases/tag/windows/1.0.15.0",
-    "sha256": "eedc2fc41c2a5606adc3af0bccd7749528005df238ac5ad4bfd4d21a32895045"
+    "version": "2.0.1.0",
+    "publishedAt": "2026-12-08T12:47:59Z",
+    "fileName": "Klassenalarm-Setup-2.0.1.0.exe",
+    "downloadUrl": "https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/Klassenalarm-Setup-2.0.1.0.exe",
+    "releaseUrl": "https://github.com/blueidhq/klassenalarm-releases/releases/tag/windows/2.0.1.0",
+    "sha256": "6949ed04ac036e4bc2f36e1de5287865b3dedc2ab960fca4437ad78c0e631c94"
   },
   "android": {
     "version": "5.2.1",

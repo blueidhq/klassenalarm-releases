@@ -3,17 +3,13 @@
 Hier finden Sie die aktuelle Version von Klassenalarm für Windows-PCs mit x64-Prozessor. Für die Installation brauchen Sie keinen Zugriff auf den Microsoft Store.
 
 <!-- download:start -->
-## Version 1.0.15.0
+## Version 2.0.1.0
 
-Veröffentlicht am 21.09.2026
+Veröffentlicht am 08.12.2026
 
-[Windows-Setup herunterladen](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/1.0.15.0/Klassenalarm-Setup-1.0.15.0.exe)
+[Windows-Setup herunterladen](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/Klassenalarm-Setup-2.0.1.0.exe)
 
-[MSIX-Bundle herunterladen](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/1.0.15.0/klassenalarm_1.0.15.0_x64.msixbundle)
-
-[Windows-Paket mit Zertifikat und Abhängigkeiten herunterladen (ZIP)](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/1.0.15.0/klassenalarm-windows-1.0.15.0.zip)
-
-[Intune-Paket mit Skripten und Anleitung herunterladen (ZIP)](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/1.0.15.0/klassenalarm-intune-1.0.15.0.zip)
+[Windows-Paket mit Zertifikat und Abhängigkeiten herunterladen (ZIP)](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/klassenalarm-windows-2.0.1.0.zip)
 <!-- download:end -->
 
 ## Installation mit dem Windows-Setup
