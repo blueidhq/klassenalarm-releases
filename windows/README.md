@@ -10,6 +10,8 @@ Veröffentlicht am 08.12.2026
 [Windows-Setup herunterladen](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/Klassenalarm-Setup-2.0.1.0.exe)
 
 [Windows-Paket mit Zertifikat und Abhängigkeiten herunterladen (ZIP)](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/klassenalarm-windows-2.0.1.0.zip)
+
+[Intune-Paket mit Skripten und Anleitung herunterladen (ZIP)](https://github.com/blueidhq/klassenalarm-releases/releases/download/windows/2.0.1.0/klassenalarm-intune-2.0.1.0.zip)
 <!-- download:end -->
 
 ## Installation mit dem Windows-Setup
