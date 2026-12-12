@@ -31,7 +31,15 @@ def version_parts(version):
 
 def prepare(archive, version, output):
     version_parts(version)
-    bundle_name = f"klassenalarm_{version}_x64.msixbundle"
+    supported_names = {
+        f"klassenalarm_{version}_x64.msixbundle",
+        f"klassenalarm.Package_{version}_x64.msixbundle",
+    }
+    bundles = [name for name in archive.namelist() if name in supported_names]
+    if len(bundles) != 1:
+        raise ValueError(f"Expected one production x64 bundle for {version}, found {len(bundles)}")
+    bundle_name = bundles[0]
+
     certificate = "klassenalarm-prod-signing.cer"
     with ZipFile(BytesIO(archive.read(bundle_name))) as bundle:
         bundle_manifest = manifest(bundle, "AppxMetadata/AppxBundleManifest.xml")
